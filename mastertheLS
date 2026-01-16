@@ -1,0 +1,1 @@
+echo 'ls -p -t --time=atime --ignore=".*" | paste -sd "," -' > mastertheLS && chmod +x mastertheLS && ./mastertheLS

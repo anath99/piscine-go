@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# Search in current directory and subdirectories for all three patterns
+
+find . \( -name 'a*' -o -type f -name '*z' -o -type f -name 'z*a!' \)
+
